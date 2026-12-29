@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agents-md-instruction-linter"
+version = "0.1.0"
+description = "Audits AGENTS.md and CLAUDE.md files for contradictory directives, broken repo paths, unverified build commands, and token bloat"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+agents-md-instruction-linter = "agents_md_instruction_linter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agents_md_instruction_linter*"]
